@@ -7,12 +7,13 @@ GitHub Profile Finder is a web application built using HTML, CSS, and JavaScript
 ---
 ## 🌐 Live 
 
-()
+(https://rahafjadallah.github.io/github-finder/)
 
 ---
 
 ## 📸 Preview
 
+https://rahafjadallah.github.io/github-finder/<img width="1366" height="649" alt="image" src="https://github.com/user-attachments/assets/635d9799-ae06-489f-8735-4cfffae22adb" />
 
 ---
 
